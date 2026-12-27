@@ -2,7 +2,7 @@
 
 **A PHP-based Telegram Bot Project**
 
-[💬 Join Our Coder Community](https://t.me/+zc4xDyN2Joo2MTk1) · [⭐ GitHub Repository](https://github.com/AFN4NX/Yuta-CHK)
+[💬 Join Our Coder Community](https://t.me/+zc4xDyN2Joo2MTk1) · [⭐ GitHub Repository](https://github.com/AFN4NX/ShadowCHK)
 
 ---
 
