@@ -1,7 +1,7 @@
 <?php
 
 
-$botToken = "6434601765:AAEMDt0Vb30bAO8p9BBIij6Zg_01hAr66Ss";
+$botToken = "xxx:xxx";
 $website = "https://api.telegram.org/bot".$botToken;
 $update = file_get_contents('php://input');
 echo $update;
